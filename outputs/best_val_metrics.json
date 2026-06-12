@@ -4,24 +4,24 @@
   "samples_f1": 0.7736842105263158,
   "hamming_loss": 0.0,
   "mAP_macro": 1.0,
-  "mAP_micro": 1.0,
+  "mAP_micro": 0.9999581064097193,
   "per_label": {
     "miner": {
-      "threshold": 0.87,
+      "threshold": 0.79,
       "f1": 1.0,
       "positive_count": 50
     },
     "rust": {
-      "threshold": 0.68,
+      "threshold": 0.42,
       "f1": 1.0,
       "positive_count": 46
     },
     "phoma": {
-      "threshold": 0.1,
+      "threshold": 0.71,
       "f1": 1.0,
       "positive_count": 58
     }
   },
   "epoch": 3,
-  "train_loss": 0.1856915957976451
+  "train_loss": 0.18541727092664093
 }
